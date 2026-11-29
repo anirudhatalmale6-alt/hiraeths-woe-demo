@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f5f0f8; --paper2:#ebe3f3; --ink:#2a2140; --muted:#6b5f86;
+  --paper:#f7f0e3; --paper2:#eee4d1; --ink:#2a2140; --muted:#6b5f86;
   --purple:#5b3fa0; --purple2:#7a5cc4; --blue:#2f6fb0; --line:#b9a8d8; --night:#1a1433;
 }
 *{box-sizing:border-box}
@@ -37,10 +37,10 @@ button{font:inherit;cursor:pointer}
 .logo small{display:block;font-family:"EB Garamond",serif;font-style:italic;font-weight:400;font-size:18px;letter-spacing:.02em;color:#e4dcff;text-shadow:0 1px 3px #000}
 .navrow{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:14px 12px 18px}
 .icons{display:flex;gap:10px}
-.icons a{width:40px;height:40px;border-radius:9px;background:#f5f0f8;color:var(--night);display:flex;align-items:center;justify-content:center;text-decoration:none;font:700 14px Cinzel,serif;box-shadow:0 2px 0 var(--night)}
+.icons a{width:40px;height:40px;border-radius:9px;background:#f7f0e3;color:var(--night);display:flex;align-items:center;justify-content:center;text-decoration:none;font:700 14px Cinzel,serif;box-shadow:0 2px 0 var(--night)}
 .icons a:hover{background:#fff;transform:translateY(-2px)}
 .icons svg{width:22px;height:22px}
-.sep{width:4px;height:38px;background:#f5f0f8;border-radius:2px}
+.sep{width:4px;height:38px;background:#f7f0e3;border-radius:2px}
 .tabs{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
 .tabs a{font-family:Cinzel,serif;font-weight:700;font-size:20px;letter-spacing:.04em;color:#fbf8ff;text-decoration:none;text-shadow:0 2px 0 var(--night),0 0 8px rgba(0,0,0,.6)}
 .tabs a:hover,.tabs a.on{color:#d7c8ff;text-shadow:0 2px 0 var(--night),0 0 12px rgba(165,140,255,.9)}
@@ -51,7 +51,7 @@ body.compact .hero-inner{padding-top:26px}
 /* ===== PAGE with folk ornament borders ===== */
 .sheet{position:relative;max-width:1180px;margin:0 auto;padding:26px 90px 60px}
 .sheet::before,.sheet::after{content:"";position:absolute;top:20px;bottom:20px;width:36px;opacity:.85;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='96' viewBox='0 0 36 96'%3E%3Cg fill='%235b3fa0'%3E%3Cpath d='M18 4 L26 14 L18 24 L10 14Z'/%3E%3Cpath d='M18 10 L22 14 L18 18 L14 14Z' fill='%23f5f0f8'/%3E%3Cpath d='M11 31 L25 45 M25 31 L11 45' stroke='%237a5cc4' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='56' r='3'/%3E%3Cpath d='M18 64 L30 76 L18 88 L6 76Z'/%3E%3Cpath d='M18 70 L24 76 L18 82 L12 76Z' fill='%23f5f0f8'/%3E%3Cpath d='M18 74 L20 76 L18 78 L16 76Z'/%3E%3C/g%3E%3C/svg%3E") repeat-y center top}
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='96' viewBox='0 0 36 96'%3E%3Cg fill='%235b3fa0'%3E%3Cpath d='M18 4 L26 14 L18 24 L10 14Z'/%3E%3Cpath d='M18 10 L22 14 L18 18 L14 14Z' fill='%23f7f0e3'/%3E%3Cpath d='M11 31 L25 45 M25 31 L11 45' stroke='%237a5cc4' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='56' r='3'/%3E%3Cpath d='M18 64 L30 76 L18 88 L6 76Z'/%3E%3Cpath d='M18 70 L24 76 L18 82 L12 76Z' fill='%23f7f0e3'/%3E%3Cpath d='M18 74 L20 76 L18 78 L16 76Z'/%3E%3C/g%3E%3C/svg%3E") repeat-y center top}
 .sheet::before{left:22px}.sheet::after{right:22px}
 h1,h2,h3{font-family:Cinzel,serif;font-weight:700;line-height:1.2;color:var(--purple)}
 h1{font-size:30px;margin:0 0 6px;text-align:center;font-variant:small-caps;letter-spacing:.04em}
@@ -81,7 +81,7 @@ h1{font-size:30px;margin:0 0 6px;text-align:center;font-variant:small-caps;lette
 .scroll .lbl{text-align:center;color:var(--purple);font-size:14px;margin:22px 0 8px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.1em}
 .next-up{max-width:784px;margin:26px auto 0;padding:12px 16px;border:2px dashed var(--line);color:var(--muted);text-align:center;font-size:16px;background:var(--paper2)}
 .next-up b{color:var(--ink)}
-.panel{max-width:784px;margin:26px auto 0;background:#fbf9fd;border:2px solid var(--night);box-shadow:5px 5px 0 var(--line);padding:16px 20px}
+.panel{max-width:784px;margin:26px auto 0;background:#fffaf1;border:2px solid var(--night);box-shadow:5px 5px 0 var(--line);padding:16px 20px}
 .panel h2{margin:0 0 10px;font-size:20px;text-align:center;font-variant:small-caps}
 .reacts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .react{border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:3px 12px;font-size:16px}
@@ -137,6 +137,20 @@ form.c textarea{min-height:80px;resize:vertical}
 footer{background:var(--night);color:#cfc5ee;text-align:center;font-size:15px;padding:22px;font-style:italic}
 footer .icons{justify-content:center;margin-bottom:10px}
 
+/* ===== paper texture samples ===== */
+body.paper-2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .10 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");background-attachment:fixed}
+body.paper-3{background-image:radial-gradient(ellipse at 50% 40%,transparent 55%,rgba(120,85,40,.22) 100%),radial-gradient(circle at 12% 70%,rgba(150,110,50,.10) 0,transparent 18%),radial-gradient(circle at 88% 22%,rgba(150,110,50,.09) 0,transparent 15%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");background-attachment:fixed;background-color:#f1e6cf}
+body.paper-4{background-image:repeating-linear-gradient(90deg,rgba(110,80,40,.05) 0 1px,transparent 1px 7px),repeating-linear-gradient(0deg,rgba(110,80,40,.035) 0 1px,transparent 1px 34px),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");background-attachment:fixed}
+body.paper-3 .panel,body.paper-3 .entry,body.paper-3 .frame{background-color:#fbf4e4}
+.papers{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--night);color:#f2ecff;border-radius:10px;padding:8px 10px;font:14px "EB Garamond",serif;box-shadow:0 4px 14px rgba(0,0,0,.35);max-width:240px}
+.papers b{display:block;font-family:Cinzel,serif;font-size:12px;letter-spacing:.1em;margin-bottom:4px}
+.papers button{display:block;width:100%;text-align:left;background:none;border:0;color:#d9d0ff;padding:2px 4px;border-radius:4px;font:inherit}
+.papers button.on{background:#3a2f78;color:#fff}
+.countdown{position:absolute;top:14px;right:16px;z-index:2;background:rgba(247,240,227,.95);color:var(--night);border:2px solid var(--night);box-shadow:0 3px 0 var(--night);padding:6px 12px;text-align:center;font-family:Cinzel,serif;font-weight:700;line-height:1.25}
+.countdown small{display:block;font-size:11px;letter-spacing:.14em}
+.countdown span{font-size:20px;letter-spacing:.04em}
+@media (max-width:760px){.countdown{position:relative;top:auto;right:auto;margin:10px auto 0;display:inline-block}.papers{font-size:15px;max-width:none;padding:6px 8px}.papers b{display:inline;margin-right:6px}.papers button{display:inline-block;width:auto;padding:2px 9px}.papers .pl{display:none}}
+
 @media (max-width:760px){
   body{font-size:17px}
   .hero{min-height:520px;background-position:center 12%}
@@ -183,9 +197,10 @@ footer .icons{justify-content:center;margin-bottom:10px}
 <div class="demo-bar">Demo preview, style 3 (illustrated header + parchment pages). The previous dark style is still here: <a href="v2/">view style 2</a></div>
 
 <header class="hero">
+  <div class="countdown" title="Example countdown to the next scheduled page"><small>NEXT PAGE IN</small><span id="cdn">…</span></div>
   <div class="hero-inner">
     <a class="badge" id="b-new" href="#/"><span class="rib">NEWEST PAGE</span><div class="hex"><i></i></div></a>
-    <a class="logo" href="#/">Hiraeth's Woe<small>A self-discovery odyssey through rich, cultured countries</small></a>
+    <a class="logo" href="#/">Hiraeth's Woe<small>New pages every other Sunday</small></a>
     <a class="badge" id="b-start" href="#/comic/1"><span class="rib">START HERE</span><div class="hex"><i></i></div></a>
   </div>
   <div class="navrow">
@@ -206,6 +221,8 @@ footer .icons{justify-content:center;margin-bottom:10px}
 </header>
 
 <main class="sheet" id="app"></main>
+<div class="papers" id="papers"><b>PAPER SAMPLES</b>
+<button data-p="1">1<span class="pl">. Plain light beige</span></button><button data-p="2">2<span class="pl">. Soft paper grain</span></button><button data-p="3">3<span class="pl">. Aged parchment</span></button><button data-p="4">4<span class="pl">. Handmade (laid) paper</span></button></div>
 <footer>
   <div class="icons"><a href="#"><svg><use href="#i-cam"/></svg></a><a href="#"><svg><use href="#i-t"/></svg></a><a href="#"><svg><use href="#i-rss"/></svg></a></div>
   Hiraeth's Woe © its creator · Website demo
@@ -223,7 +240,7 @@ const CHAPTERS=[
     {title:"Page 4",img:"c1-04",date:"2026-11-15T08:00"}]}
 ];
 const STORIES=[{id:"main",title:"Main Storyline",sub:"The journey",cover:"c1-00"},{id:"fireplace",title:"Stories Over the Fireplace",sub:"Special episodes",cover:"pro-02"}];
-const NEXT_PAGE={title:"Late Birthday Gift, Page 5",date:"2026-12-13T08:00"}; // demo example of a scheduled page
+const NEXT_PAGE=(()=>{let t=new Date("2026-11-15T08:00");while(t<=new Date())t=new Date(t.getTime()+14*864e5);return {title:"Late Birthday Gift, next page",date:t.toISOString()}})(); // demo: every 2 weeks
 const LORE=[
   {id:"felix",topic:"Characters",title:"Felix",text:"Sample entry. Your character profile goes here: character sheet, description, personality, age and art gallery."},
   {id:"mari",topic:"Characters",title:"Mari",text:"Sample entry. Each character gets their own page with art and a link back to the comic pages they appear in."},
@@ -360,6 +377,12 @@ document.addEventListener("keydown",e=>{
   if(e.key==="ArrowRight"&&n<PAGES.length)location.hash="#/comic/"+(n+1);
   if(e.key==="ArrowLeft"&&n>1)location.hash="#/comic/"+(n-1);
 });
+// paper samples
+function setPaper(n){document.body.classList.remove("paper-2","paper-3","paper-4");if(n>1)document.body.classList.add("paper-"+n);document.querySelectorAll("#papers button").forEach(b=>b.classList.toggle("on",b.dataset.p==n));store.set("paper",n)}
+document.getElementById("papers").onclick=e=>{const b=e.target.closest("button");if(b)setPaper(+b.dataset.p)};
+setPaper(+(new URLSearchParams(location.search).get("paper")||store.get("paper",2)));
+// countdown
+(function(){const el=document.getElementById("cdn");const tick=()=>{let ms=new Date(NEXT_PAGE.date)-Date.now();if(ms<0)ms=0;const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;el.textContent=`${d}d ${String(h).padStart(2,"0")}h ${String(m).padStart(2,"0")}m ${String(s).padStart(2,"0")}s`};tick();setInterval(tick,1000)})();
 addEventListener("hashchange",route);route();
 </script>
 </body>
