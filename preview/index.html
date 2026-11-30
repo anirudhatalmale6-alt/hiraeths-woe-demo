@@ -25,6 +25,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 /*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
 </style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=/hiraeths-woe-demo/preview/wp-includes/blocks/heading/style.min.css */
+</style>
 <style id="wp-block-paragraph-inline-css">
 .is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
 /*# sourceURL=/hiraeths-woe-demo/preview/wp-includes/blocks/paragraph/style.min.css */
@@ -77,53 +81,65 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <a class="skip" href="index.html#main">Skip to content</a>
 
 <header class="hero" style="background-image:url(wp-content/uploads/2026/11/Prologue-page-2.webp);background-position:center 35%">
-			<div class="countdown" data-next="2026-12-13T08:00:00+00:00" data-mode="seconds">
-			<small>NEXT PAGE IN</small><span class="cd-val">…</span>
-		</div>
-		<div class="hero-inner">
+	<div class="topright">
+					<div class="countdown" data-next="2026-12-13T08:00:00+00:00" data-mode="seconds">
+				<small>NEXT PAGE IN</small><span class="cd-val">…</span>
+			</div>
+				<a class="rss-btn" href="/hiraeths-woe-demo/preview/archive/feed/" title="Get new pages in your feed reader (RSS)"><svg aria-hidden="true"><use href="#i-rss"/></svg> Subscribe</a>
+	</div>
+	<div class="hero-inner">
 					<a class="badge" href="comic/late-birthday-gift-page-4/index.html"><span class="rib">NEWEST PAGE</span><span class="hex"><i style="background-image:url(wp-content/uploads/2026/11/raw4-360x496.webp)"></i></span></a>
 				<a class="logo" href="index.html">Hiraeth&#039;s Woe<small>New pages every other Sunday</small></a>
 					<a class="badge" href="comic/prologue-page-2/index.html"><span class="rib">START HERE</span><span class="hex"><i style="background-image:url(wp-content/uploads/2026/11/Prologue-page-2-360x497.webp)"></i></span></a>
 			</div>
 	<div class="navrow">
-		<div class="icons"><a href="https://instagram.com/" target="_blank" rel="noopener me" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://tumblr.com/" target="_blank" rel="noopener me" title="Tumblr"><svg aria-hidden="true"><use href="#i-tumblr"/></svg></a><a href="/hiraeths-woe-demo/preview/archive/feed/" title="Subscribe (RSS)"><svg aria-hidden="true"><use href="#i-rss"/></svg></a></div>
-		<span class="sep"></span>
-		<nav class="tabs" aria-label="Main"><a href="info/index.html">Info</a><a href="index.html" class="on" aria-current="page">Home</a><a href="comic/late-birthday-gift-page-4/index.html">Read</a><a href="archive/index.html">Archive</a><a href="notices/index.html">Notices</a><a href="shop/index.html">Shop</a></nav>
+		<div class="icons"><a href="https://instagram.com/" target="_blank" rel="noopener me" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://tumblr.com/" target="_blank" rel="noopener me" title="Tumblr"><svg aria-hidden="true"><use href="#i-tumblr"/></svg></a></div>
+		<nav class="tabs" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="archive/index.html">Archive</a><a href="worldbuilding/index.html">Worldbuilding</a></nav>
 	</div>
 </header>
 <main class="sheet" id="main">
-	<h1>Welcome, traveller</h1>
-	<p class="sub">A self-discovery odyssey through rich, cultured countries</p>
-
-	<div class="home-actions">
-					<a class="btn big primary" href="comic/late-birthday-gift-page-4/index.html">Read the newest page</a>
-				<a class="btn big" id="continue-reading" href="index.html#" hidden>Continue where you left off <small></small></a>
-					<a class="btn big" id="start-reading" href="comic/prologue-page-2/index.html">New here? Start from the beginning</a>
-			</div>
 
 			<section class="panel notice-card">
 			<h2>Notice board</h2>
 			<h3>Welcome to the new website!</h3>
 			<p class="when">November 29, 2026</p>
 			<div class="entry-content"><p class="wp-block-paragraph">Sample notice: Hiraeth&#8217;s Woe has a new home. New pages every other Sunday. Thank you for reading!</p></div>
-			<p><a href="notices/index.html">All notices &rarr;</a></p>
+			<p class="more"><a href="notices/index.html">Older notices &rarr;</a></p>
 		</section>
 	
-			<section class="home-latest">
-			<h2>Latest page</h2>
-						<a class="frame small" href="comic/late-birthday-gift-page-4/index.html"><img width="360" height="496" src="wp-content/uploads/2026/11/raw4-360x496.webp" class="attachment-hw-thumb size-hw-thumb wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="wp-content/uploads/2026/11/raw4-360x496.webp 360w, wp-content/uploads/2026/11/raw4-218x300.webp 218w, wp-content/uploads/2026/11/raw4-743x1024.webp 743w, wp-content/uploads/2026/11/raw4-768x1059.webp 768w, wp-content/uploads/2026/11/raw4.webp 900w" sizes="(max-width: 360px) 100vw, 360px" /></a>
-			<p class="crumb">Late Birthday Gift · Page 4</p>
-		</section>
+	<div class="home-actions">
+				<a class="btn big primary" id="continue-reading" href="index.html#" hidden>Continue reading <small></small></a>
+		<a class="btn big primary" id="start-reading" href="archive/index.html">Start reading</a>
+					<a class="btn big" href="comic/late-birthday-gift-page-4/index.html">Newest page</a>
+			</div>
+
+			<article class="article entry-content dropcap home-intro">
+			
+<h2 class="wp-block-heading">Preface</h2>
+
+
+
+<p class="wp-block-paragraph">Sample text: this is where the preface of the story goes. Who are the travellers, where does the journey begin, and what is the Tendarrier? A few lines to welcome new readers into the world.</p>
+
+
+
+<h2 class="wp-block-heading">About the artist</h2>
+
+
+
+<p class="wp-block-paragraph">Sample text: a little about you, how the comic started, and where else readers can find your art.</p>
+		</article>
 	</main>
 <footer class="site-footer">
-	<div class="icons"><a href="https://instagram.com/" target="_blank" rel="noopener me" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://tumblr.com/" target="_blank" rel="noopener me" title="Tumblr"><svg aria-hidden="true"><use href="#i-tumblr"/></svg></a><a href="/hiraeths-woe-demo/preview/archive/feed/" title="Subscribe (RSS)"><svg aria-hidden="true"><use href="#i-rss"/></svg></a><a href="shop/index.html" title="Shop"><svg aria-hidden="true"><use href="#i-bag"/></svg></a></div>
+	<div class="icons"><a href="https://instagram.com/" target="_blank" rel="noopener me" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://tumblr.com/" target="_blank" rel="noopener me" title="Tumblr"><svg aria-hidden="true"><use href="#i-tumblr"/></svg></a><a href="/hiraeths-woe-demo/preview/archive/feed/" title="Subscribe (RSS)"><svg aria-hidden="true"><use href="#i-rss"/></svg></a></div>
+				<p class="contact">Contact: <a href="mailto:&#104;&#101;l&#108;o&#064;&#101;x&#097;&#109;&#112;&#108;e&#046;&#099;om">&#104;ello&#064;exampl&#101;&#046;&#099;om</a></p>
 		<p>&copy; 2026 Hiraeth&#039;s Woe · <a href="/hiraeths-woe-demo/preview/archive/feed/">Subscribe (RSS)</a></p>
 </footer>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hiraeth-woe/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
 <script id="hw-site-js-extra">
-var HW = {"ajax":"/hiraeths-woe-demo/preview/wp-admin/admin-ajax.php","nonce":"5050a6a46d"};
+var HW = {"ajax":"/hiraeths-woe-demo/preview/wp-admin/admin-ajax.php","nonce":"61e258000f"};
 //# sourceURL=hw-site-js-extra
 </script>
 <script id="hw-site-js" src="wp-content/themes/hiraeth-woe/assets/js/site.js%3Fver=1.0.0"></script>
