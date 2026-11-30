@@ -26,6 +26,18 @@
 		setInterval(tick, mode === 'seconds' ? 1000 : 30000);
 	}
 
+	/* Slim tab bar appears once the banner's tabs scroll out of view */
+	var navrow = document.querySelector('.hero .navrow');
+	var bar = document.querySelector('.stickybar');
+	if (navrow && bar && 'IntersectionObserver' in window) {
+		new IntersectionObserver(function (entries) {
+			var off = !entries[0].isIntersecting && entries[0].boundingClientRect.top < 0;
+			document.body.classList.toggle('stuck', off);
+			bar.setAttribute('aria-hidden', off ? 'false' : 'true');
+			bar.querySelectorAll('a').forEach(function (a) { if (off) { a.removeAttribute('tabindex'); } else { a.setAttribute('tabindex', '-1'); } });
+		}).observe(navrow);
+	}
+
 	/* Remember the reader's place (saved in their own browser, no account) */
 	var main = document.querySelector('main[data-page-url]');
 	if (main) {
